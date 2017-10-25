@@ -9,4 +9,4 @@ The logo should make use of the [middle dot](https://en.wikipedia.org/wiki/Chine
 
 This is a fairly clever idea and makes for a nice logo and funny easter egg. It should probably be ````sino‧study```` and then some basic logo shape following, possibly with a variation in font weight and colour.
 
-The logo shape could resemble a square Chinese stamp and might possible use either real or faked hanzi inside it.
+The logo shape could resemble a square Chinese stamp with real or faked hanzi inside it.

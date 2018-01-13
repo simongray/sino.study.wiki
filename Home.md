@@ -1,6 +1,7 @@
 Welcome to the sino.study wiki!
 
 # Architecture
+The app consists of a basic backend service and a frontend SPA. In order to reduce excess computation and reduce overall costs, as much as possible has to be precompiled before/when launching the backend service (.e.g dictionary db). What cannot be precompiled, must be moved to the frontend SPA in order to distribute resource consumption. The computations that remain which can neither be precompiled, nor moved to the browser space are then left in the backend service; this includes Java-dependent things such as the CoreNLP-based grammar analysis.
 
 ## Internal libraries
 The app makes use several internal libraries that will eventually be moved out into separate repositories after they have matured. The first one to will probably be sinostudy.pinyin.

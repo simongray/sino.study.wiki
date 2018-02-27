@@ -4,10 +4,10 @@ New dictionary data structure
 ### Current format
 The basic dictionary is too simplistic:
 
-* creates duplicates in lists when using simplified Chinese
-* characters feature multiple times in lists if pronunciation differs
-* provides 1:1 conversions between traditional and simplified, even when a simplified character takes the role of multiple traditional characters
-* the URIs are not semantic as they rely on search result ordering (which may even be subject to change)
+* It creates duplicates in lists when using simplified Chinese.
+* The characters feature multiple times in lists if pronunciation differs.
+* It provides 1:1 conversions between traditional and simplified, even when a simplified character takes the role of multiple traditional characters.
+* The URIs are not semantic as they rely on search result ordering (which may even be subject to change).
 
 ### New format
 The new format is a single hanzi dictionary (+ pinyin dictionaries and eventually an English-Chinese one):
@@ -23,8 +23,11 @@ The new format is a single hanzi dictionary (+ pinyin dictionaries and eventuall
 
 In the new hanzi dictionary, each entry's key is a Chinese word or character. Its value is a single map taking the shape presented above, e.g. "国" might be a key and the above map would then be it's value.
 
-The :script can be either :simplified, :traditional or :both.
+* The :script can be either :simplified, :traditional or :both.
+* The :traditional script :variations and possible :simplified variations are all listed directly in the entry.
+* The :usages maps the set of definitions to a Pinyin key. 
 
-The :traditional script :variations and possible :simplified variations are all listed directly in the entry.
+The reason that the :script key exists rather than two separate dictionaries, is the insight that simplified/traditional characters are really just formalised variants and both sets should just be considered as two subsets of a larger hanzi set. Many words and characters are identical across the two scripts.
 
-The :usages maps the set of definitions to a Pinyin key. 
+### New behaviour of simp/trad button
+Since the opposing script's data is now no longer pre-loaded and since there is going to be several one-to-many or even many-to-many relationships in the new data structure, it is not possible to switch between scripts in the way that was done before. Perhaps the button should die completely? It will, if it doesn't find a new purpose.

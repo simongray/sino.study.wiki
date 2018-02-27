@@ -23,9 +23,9 @@ The new format is a single hanzi dictionary (+ pinyin dictionaries and eventuall
 
 In the new hanzi dictionary, each entry's key is a Chinese word or character. Its value is a single map taking the shape presented above, e.g. "国" might be a key and the above map would then be it's value.
 
-* The :script can be either :simplified, :traditional or :both.
+* :script can be either :simplified, :traditional or :both.
 * The :traditional script :variations and possible :simplified variations are all listed directly in the entry.
-* The :usages maps the set of definitions to a Pinyin key. 
+* :usages contains a map from Pinyin keys to the sets of definitions.
 
 The reason that the :script key exists rather than two separate dictionaries, is the insight that simplified/traditional characters are really just formalised variants and both sets should just be considered as two subsets of a larger hanzi set. Many words and characters are identical across the two scripts.
 

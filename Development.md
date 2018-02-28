@@ -14,7 +14,7 @@ The new format is a single hanzi dictionary (+ pinyin dictionaries and eventuall
 
 ````Clojure
 {:scripts    #{:simplified}
- :variations {:traditional #{國}}
+ :variations {:traditional #{"國"}}
  :usages     {"ɡuo2" #{"country"
                        "nation"
                        "China"}}}

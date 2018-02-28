@@ -13,11 +13,11 @@ The basic dictionary is too simplistic:
 The new format is a single hanzi dictionary (+ pinyin dictionaries and eventually an English-Chinese one):
 
 ````Clojure
-{:scripts #{:simplified}
+{:scripts    #{:simplified}
  :variations {:traditional #{國}}
- :usages {"ɡuo2" #{"country"
-                   "nation"
-                   "China"}}}
+ :usages     {"ɡuo2" #{"country"
+                       "nation"
+                       "China"}}}
 ````
 
 In the new hanzi dictionary, each entry's key is a Chinese word or character. Its value is a single map taking the shape presented above, e.g. "国" might be a key and the above map would then be it's value.

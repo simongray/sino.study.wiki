@@ -40,9 +40,11 @@ External resources other than CC-CEDICT can be used to add new useful info when 
 ````Clojure
 {...
  ::classifiers {::traditional #{}
-                ::simplified #{}}
+                ::simplified  #{}}
  ...}
 ````
+
+Classifiers are retained, although possibly in a simplified form (no pinyin included).
 
 #### Frequency
 

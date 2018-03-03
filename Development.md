@@ -30,7 +30,7 @@ In the new hanzi dictionary, each entry's key is a Chinese word or character. It
 The reason that the :script key exists rather than two separate dictionaries, is the insight that simplified/traditional characters are really just formalised variants and both sets should just be considered as two subsets of a larger hanzi set. Many words and characters are identical across the two scripts.
 
 ### New behaviour of simp/trad button
-Since the opposing script's data is now no longer pre-loaded and since there is going to be several one-to-many or even many-to-many relationships in the new data structure, it is not possible to switch between scripts in the way that was done before. Perhaps the button should die completely? ~~It will, if it doesn't find a new purpose.~~ **It is still needed to switch between traditional/simplified classifiers, embedded hanzi and other parts of the dictionary entry. Not going away now. **
+Since the opposing script's data is now no longer pre-loaded and since there is going to be several one-to-many or even many-to-many relationships in the new data structure, it is not possible to switch between scripts in the way that was done before. Perhaps the button should die completely? ~~It will, if it doesn't find a new purpose.~~ **It is still needed to switch between traditional/simplified classifiers, embedded hanzi and other parts of the dictionary entry. Not going away now.**
 
 ### Extensions to entries
 External resources other than CC-CEDICT can be used to add new useful info when available.

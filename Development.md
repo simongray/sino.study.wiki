@@ -46,3 +46,5 @@ External resources other than CC-CEDICT can be used to add new useful info when 
 ````
 
 This shows normalised frequency scores for a word. The character score is only available for single characters and is relevant since it a character might be a frequent component of other words, while not necessarily being frequently (or ever) used as a word in itself.
+
+The info could be used to display whether a word is in common use on a dictionary entry page (very useful for learners). A separate frequency list data structure could also be used to build /frequency/words and /frequency/characters endpoints.

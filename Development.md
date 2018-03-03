@@ -13,9 +13,10 @@ The basic dictionary is too simplistic:
 The new format is a single hanzi dictionary (+ pinyin dictionaries and eventually an English-Chinese one):
 
 ````Clojure
-{:scripts    #{:simplified}
- :variations {:traditional #{"國"}}
- :uses       {"ɡuo2" #{"country"
+{::word       "国"
+ ::scripts    #{::simplified}
+ ::variations {::traditional #{"國"}}
+ ::uses       {"ɡuo2" #{"country"
                        "nation"
                        "China"}}}
 ````

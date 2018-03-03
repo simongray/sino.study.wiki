@@ -31,3 +31,18 @@ The reason that the :script key exists rather than two separate dictionaries, is
 
 ### New behaviour of simp/trad button
 Since the opposing script's data is now no longer pre-loaded and since there is going to be several one-to-many or even many-to-many relationships in the new data structure, it is not possible to switch between scripts in the way that was done before. Perhaps the button should die completely? It will, if it doesn't find a new purpose.
+
+### Extensions to entries
+External resources other than CC-CEDICT can be used to add new useful info when available.
+
+
+#### Frequency
+
+````Clojure
+{...
+ ::frequency {::word 0.22
+              ::character 0.531}
+ ...}
+````
+
+This shows normalised frequency scores for a word. The character score is only available for single characters and is relevant since it a character might be a frequent component of other words, while not necessarily being frequently (or ever) used as a word in itself.

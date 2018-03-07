@@ -1,6 +1,5 @@
 New dictionary data structure
 -----------------------------
-
 ### Current format
 The basic dictionary is too simplistic:
 
@@ -58,3 +57,8 @@ Classifiers are retained, although possibly in a simplified form (no pinyin inc
 This shows normalised frequency scores for a word. The character score is only available for single characters and is relevant since it a character might be a frequent component of other words, while not necessarily being frequently (or ever) used as a word in itself.
 
 The info could be used to display whether a word is in common use on a dictionary entry page (very useful for learners). A separate frequency list data structure could also be used to build /frequency/words and /frequency/characters endpoints.
+
+
+Sound component chains
+----------------------
+The sound components of various characters can be traced back to a "sound radical" of sorts which may contain helpful information for learning the character. An example is 蔬 (as in "蔬菜") which is categorised with the grass radical up top and a sound component below. The sound component is 疏 (shū -- sparse, scanty), but _its_ sound component is 疋 (pǐ, shū) which is a pictogram and doesn't contain a sound component of its own. This could then be considered a "sound radical". These connections could easily be established from the makemeahanzi data set and precomputed and put into every character entry (perhaps displayed as a chain of sorts, e.g. 疏 <- 疋).

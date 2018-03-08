@@ -63,7 +63,7 @@ Sound component chains
 ----------------------
 The sound components of various characters can be traced back to a "sound radical" of sorts which may contain helpful information for learning the character. An example is 蔬 (as in "蔬菜") which is categorised with the grass radical up top and a sound component below. The sound component is 疏 (shū -- sparse, scanty), but _its_ sound component is 疋 (pǐ, shū) which is a pictogram and doesn't contain a sound component of its own. This could then be considered a "sound radical". These connections could easily be established from the makemeahanzi data set and precomputed and put into every character entry (perhaps displayed as a chain of sorts, e.g. 疏 <- 疋).
 
-As a further help to learners, any matching Pinyin final or initial should be underlined or otherwise marked, e.g. for the chain described in the previous paragraph, every syllable would be underlined all the way back in the chain.
+As a further help to learners, any matching Pinyin final or initial should be underlined or otherwise marked, e.g. for the chain described in the previous paragraph, every syllable would be underlined all the way back in the chain. One issue that this represents is when Pinyin has inconsistent representations of sounds, e.g. 悔 huì from mei3 from mu3. In this case, there needs to be a sort of rhyming dictionary mapping of Pinyin finals.
 
 Use ruby tags throughout project
 --------------------------------

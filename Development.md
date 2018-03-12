@@ -77,4 +77,6 @@ https://www.w3schools.com/tags/tag_ruby.asp
 
 Special font for seal script
 -------
-For character entries. Is it possible to selectively download single characters? (it is: https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/webfont-optimization) Or perhaps enable in setting which required referring to external source? 
+For character entries. Is it possible to selectively download single characters? (it is: https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/webfont-optimization) Or perhaps enable in setting which required referring to external source?
+
+Didot font can be referenced from Google fonts: https://fonts.google.com/specimen/GFS+Didot

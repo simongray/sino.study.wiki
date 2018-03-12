@@ -13,7 +13,7 @@ Can match and convert between different kinds of Hanyu Pinyin.
 The dictionary backend.
 
 ### sinostudy.rim
-Various functions that are too abstract or too generally useful to put in more specialised libraries, i.e. they really should be a part of Clojure core. The name "rim" is play on "core".
+Various functions that are too abstract or too generally useful to put in more specialised libraries, i.e. they really should be a part of Clojure core. The name "rim" is a play on "core".
 
 # Design
 

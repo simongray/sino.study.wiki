@@ -65,6 +65,10 @@ The sound components of various characters can be traced back to a "sound radica
 
 As a further help to learners, any matching Pinyin final or initial should be underlined or otherwise marked, e.g. for the chain described in the previous paragraph, every syllable would be underlined all the way back in the chain. One issue that this represents is when Pinyin has inconsistent representations of sounds, e.g. 悔 huì from mei3 from mu3. In this case, there needs to be a sort of rhyming dictionary mapping of Pinyin finals.
 
+Don't confuse with
+------------------
+This could be implemented based on character decomposition and perhaps sorting by stroke count and/or frequency for the varying component. Maybe limited to 1-3 characters. This would require data for stroke counts and perhaps using stroke composition to approximate components that look alike.
+
 Use ruby tags throughout project
 --------------------------------
 Pinyin usually always follows characters. The ruby tag is the standard for representing a phonetic representation of scripts like Chinese.

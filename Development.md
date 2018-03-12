@@ -74,3 +74,7 @@ Use ruby tags throughout project
 Pinyin usually always follows characters. The ruby tag is the standard for representing a phonetic representation of scripts like Chinese.
 
 https://www.w3schools.com/tags/tag_ruby.asp
+
+Special font for seal script
+-------
+For character entries. Is it possible to selectively download single characters? Or perhaps enable in setting which required referring to external source? 

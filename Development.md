@@ -77,4 +77,4 @@ https://www.w3schools.com/tags/tag_ruby.asp
 
 Special font for seal script
 -------
-For character entries. Is it possible to selectively download single characters? Or perhaps enable in setting which required referring to external source? 
+For character entries. Is it possible to selectively download single characters? (it is: https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/webfont-optimization) Or perhaps enable in setting which required referring to external source? 

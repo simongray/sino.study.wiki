@@ -1,6 +1,6 @@
 New dictionary data structure
 -----------------------------
-### Current format
+### Old format
 The basic dictionary is too simplistic:
 
 * It creates duplicates in lists when using simplified Chinese.
